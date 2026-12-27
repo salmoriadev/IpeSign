@@ -6,6 +6,8 @@
 # Binários e Build
 /ipesign
 tmp/
+sign.json
+sign-persist.json
 data/
 
 # Go
